@@ -26,7 +26,7 @@ Rest-Assured is a Java-based library that is used to test RESTful Web Services
 ### EndPoint
 API endpoint is a point at which the interface allows two software programs to communicate with each other. Lets say one program wants to retrieve data from another program then the API will ask the end point/the location or the point from where the data should be fetched and pass that information to the other program. Whether the data is retrieved or not, it will send back the response.
 
-The structure of end point = `{domain/host}/{resource}?{parameters if any}`
+The structure of end point = `{domain/host/baseUrl}/{resource}?{parameters if any}`
 <br>Example: https://mycompany.com/users?id=234
 
 The domain/host is also called as baseURL and the parameters as query parameters.
