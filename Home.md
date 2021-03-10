@@ -30,3 +30,7 @@ The structure of end point = `{domain/host}/{resource}?{parameters if any}`
 <br>Example: https://mycompany.com/users?id=234
 
 The domain/host is also called as baseURL and the parameters as query parameters.
+
+### Query Parameters
+API Query parameters can be defined as the optional key-value pairs that appear after the question mark in the URL. They are extensions of the URL that are used to help define specific content or actions based on the data being passed.
+<br>Example - In the above url, we are passing the id information to filter out the resource and send the details of the users whose id is 234
