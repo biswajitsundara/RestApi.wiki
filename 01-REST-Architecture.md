@@ -8,11 +8,11 @@
 |                      |             |   POST            |               |                |
 |                      |             |                   |               |                |
 |   ________________   |  json/xml   |   DELETE          |  http/s       |                | 
-|  |                |  | ----------> |                   | <-------->    |   Database     |
+|  |                |  | ----------&gt; |                   | &lt;--------&gt;    |   Database     |
 |  | IOS App        |  |   request   |   PUT             |               |                |
 |  |________________|  |             |                   |               |   App Server   |
 |                      |   json/xml  |   PATCH           |               |                |
-|                      | <---------- |                   |               |                | 
+|                      | &lt;---------- |                   |               |                | 
 |   ________________   |   response  |   Custom Params   |               |                |
 |  |                |  |             |                   |               |________________|                 
 |  | Browser/Web    |  |             |                   |
@@ -22,5 +22,4 @@
 
     Application Layer                    Middle Layer
        Frint End                             API 
-
 </pre>
