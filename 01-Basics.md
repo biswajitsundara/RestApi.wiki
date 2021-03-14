@@ -19,6 +19,27 @@
 * This means it will hit the endpoint in the server and generate a response. 
 * Example: https://instagram.com/users/self/folows
 
+## Path Parameters
+* This is part of the endpoint
+* Path Parameters comes before query parameters
+* This is separated by `slash(/)` from the resource
+* This simply means to locate resource from a collection
+* We can also say this is a sub resource or child resource
+* Here Orders is the resource and 1111 is the path parameter
+* This will pick the order id 1111 from all the orders
+* Syntax : `resource/{path_parameter}`
+* Example: `/orders/1111`
+
+## Query Parameters
+* This is part of the endpoint
+* This comes after the path parameter 
+* This simply means to filter the resources
+* This is represented with a key value pair
+* Query params appear after the question mark `(?)`
+* This will fetch the user information whose id is = 123
+* Syntax: `resource/?key=value`
+* Example: `users/?id=123`
+
 ## Note
 Some folks say endpoint is the complete url like `https://google.com/images` however that's not right. Endpoint is only the path that points to the resource like `/images`. In swagger we see the endpoints and the GET/POST methods beside that. Also we might have the `qa` server or `prod` server but the end points do not change. Only the basepath or host changes.
 
