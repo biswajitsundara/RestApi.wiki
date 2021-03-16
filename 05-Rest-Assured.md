@@ -10,4 +10,6 @@ Below are the mandatory jar files required for Rest Assured API testing project.
 * xml-path
 * json-schema-validator
 
-
+## Other Jars
+* Junit-jupiter
+* hamcrest
