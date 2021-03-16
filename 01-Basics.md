@@ -14,6 +14,7 @@
 ## URL
 * Stands for Uniform Resource Locator
 * URL = BasePath + EndPoint
+* Or URL = BasePath/{resource}/{path_parameter}?{key=value}
 * We know each endpoint can be accessed using a http method
 * So use the http method to access the URL
 * This means it will hit the endpoint in the server and generate a response. 
@@ -39,6 +40,11 @@
 * This will fetch the user information whose id is = 123
 * Syntax: `resource/?key=value`
 * Example: `users/?id=123`
+
+## Headers/Cookies
+* Additional information sent with the request.
+* Usually the authentication information, content type etc.
+* Once cookie is set, it will be for the entire session.
 
 ## Note
 Some folks say endpoint is the complete url like `https://google.com/images` however that's not right. Endpoint is only the path that points to the resource like `/images`. In swagger we see the endpoints and the GET/POST methods beside that. Also we might have the `qa` server or `prod` server but the end points do not change. Only the basepath or host changes.
