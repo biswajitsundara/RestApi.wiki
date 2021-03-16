@@ -1,4 +1,4 @@
-### BasePath
+## BasePath
 * This is the address of the server where APIs are hosted.
 * This is also called BaseURI/domain/Host etc.
 * Example: https://google.com
