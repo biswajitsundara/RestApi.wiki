@@ -63,3 +63,55 @@ System.out.println(resBodyString);
 }
 
 </pre>
+
+
+## Making GET call
+<pre>
+import io.restassured.RestAssured;
+import io.restassured.response.Response;
+import io.restassured.response.ResponseBody;
+import io.restassured.specification.RequestSpecification;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;  
+
+
+public class GetPlace {
+
+	public static void main(String args[]) {
+
+//1.Set the base URL
+RestAssured.baseURI = "https://rahulshettyacademy.com";
+
+//2.Create the request Object
+RequestSpecification httpRequest = RestAssured.given();
+
+//3.Add query parameter
+httpRequest.queryParam("key", "qaclick123");
+httpRequest.queryParam("place_id","2249b1dcb89cc331e1c7eadd1d908f6b");
+
+//4.Add header information
+httpRequest.header("ContentType","application/json");
+
+
+//6.Make the POST call and get response
+Response response = httpRequest.get("/maps/api/place/get/json");
+
+//7.Validate status code
+assertEquals(response.getStatusCode(), 200);
+
+//8.Save response body
+ResponseBody resBody = response.getBody();
+
+//9.Convert response body to string
+String resBodyString = resBody.asString();
+
+//10.Validate Body contains text
+assertTrue(resBodyString.contains("address"));
+
+//11.Print response
+System.out.println(resBodyString);
+
+	}
+}
+
+</pre>
