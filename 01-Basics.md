@@ -38,8 +38,8 @@
 * This is represented with a key value pair
 * Query params appear after the question mark `(?)`
 * This will fetch the user information whose id is = 123
-* Syntax: `resource/?key=value`
-* Example: `users/?id=123`
+* Syntax: `resource?key=value`
+* Example: `users?id=123`
 
 ## Headers/Cookies
 * Additional information sent with the request.
