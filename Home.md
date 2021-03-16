@@ -21,6 +21,7 @@ Lets look into different terminologies
 * If we put that API over web as the client/server model and following http protocol 
 * Then that will become webservice. 
 * That's why all webservices are APIs however not all APIs are webservices.
+* In real time people refer API and services interchangeably.
 
 ###  REST API vs RESTful API?
 * No difference and both are same 
@@ -34,3 +35,9 @@ Lets look into different terminologies
 * Rest-Assured is a Java-based library that is used to test RESTful Web Services
 * Simply we can say Rest Assured is a jar file that we need to test REST APIs.
 * REST API defines a set of operations those can be performed to send requests and receive response from the server via HTTP Protocol. 
+
+### REST and SOAP
+* Mostly legacy applications are on SOAP
+* SOAP is heavy and tight authentication/validation
+* REST is used in micro services architecture and now a days its widely used.
+* It's light weight and easy to build and mantain
