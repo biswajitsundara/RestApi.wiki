@@ -80,9 +80,10 @@ Compare the response with the sample response you have
 }
 </pre> 
 * And we will get the response as
-{
+<pre>{
   "msg": "Address successfully updated"
-} 
+}
+</pre> 
 * Please note, in real time `POST` is also used instead of `PUT`
 * Again it depends on how the API is designed.
 
