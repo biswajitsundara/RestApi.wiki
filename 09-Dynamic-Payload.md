@@ -18,7 +18,7 @@ The solution is to go for `dynamic payload` and there are different ways to achi
 * **Serialization/De Serialization** - One of the most efficient and widely used approach using POJO classes  
 
 ## Parameterized Payload
-Check the example below.
+Below is a simple example to use parameterized payload. Also lets say we want to create 100 employees then we don't have to add too much code. We can use testNG data provider. The data provider will return an array of the 2D string arrays and that will run multiple times and using this parameterized approach we can make 100 unique API calls.
 <pre>
 public class ParameterizedPayload {
 
