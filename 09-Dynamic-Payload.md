@@ -1,0 +1,18 @@
+A payload in API is the actual data pack that is sent with the GET/POST method in HTTP
+* It is the crucial information that you submit to the server when you are making an API request. 
+* The payload can be sent or received in various formats, including JSON/XML
+* The payload can be static or dynamic
+
+## Static Payload
+Lets say we want to create an employee using REST services. Basically we will have a json file with the employee information that we will send making a POST call. Static payload means the file is available and we will send the file as it is via the POST call and the employees will be created.
+
+## Problems
+There are problems in the static payload.
+* Whenever we create an employee then the `id` will be generated. Next time if we try to create the same employee (using static) data then that's not going to work right? so one option is we need to cleanup after creating the employee each time.
+* Lets say we have to create 100 employees then having 100 json files for each employee is too much to handle.
+
+## Dynamic Payload
+The solution is to go for `dynamic payload` and there are different ways to achieve it.
+* Create the payload string in java classes having variable names in it and as per the testcases change the values in the variables before consuming the string.
+*   
+
