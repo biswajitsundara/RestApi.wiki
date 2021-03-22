@@ -13,6 +13,7 @@ There are problems in the static payload.
 
 ## Dynamic Payload
 The solution is to go for `dynamic payload` and there are different ways to achieve it.
-* Create the payload string in java classes having variable names in it and as per the testcases change the values in the variables before consuming the string.
-*   
+* **Parameterized Payload** - Have the payload strings in java class with variable names and as per the testcase assign the values them.
+* **Using Hashmap** - Read the column values from excel and using hash map build the json payload
+* **Serialization/De Serialization** - One of the most efficient and widely used approach using POJO classes  
 
