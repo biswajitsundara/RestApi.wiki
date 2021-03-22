@@ -17,3 +17,26 @@ The solution is to go for `dynamic payload` and there are different ways to achi
 * **Using Hashmap** - Read the column values from excel and using hash map build the json payload
 * **Serialization/De Serialization** - One of the most efficient and widely used approach using POJO classes  
 
+## Parameterized Payload
+Check the example below.
+<pre>
+public class ParameterizedPayload {
+
+  public static String getEmployeeInfo(String empName, String dob, String sex, int sal) {
+
+    return "{\r\n" + 
+             "   \"name\": \""+empName+"\",\r\n" + 
+             "    \"dob\": \""+dob+"\",\r\n" + 
+             "    \"sex\": \""+sex+"\",\r\n" + 
+             "    \"salary\": "+sal+"\r\n" + 
+           "}";
+     }
+
+     public static void main(String args[]) {
+
+        httpRequest.body(getEmployeeInfo("Priyanka Jonas","19-Aug-1980","Female",3000));
+
+     }
+}
+
+</pre>
