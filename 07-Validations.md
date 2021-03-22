@@ -19,13 +19,13 @@ public class ResponseValidations {
 		JsonPath jp = new JsonPath(responseString);
 		String actualValue = jp.getString(fieldname);
 		assertThat(actualValue,equalTo(expvalue));
-		System.out.println("Field value matched : Expected= "+expvalue +" Actual Value= "+actualValue);
+		System.out.println("Value matched : Expected= "+expvalue +" Actual Value= "+actualValue);
 	}
 
 	public static void validateHeaders(String fieldname,String expvalue) {
 		String actualValue = response.getHeader(fieldname);
 		assertThat(actualValue,equalTo(expvalue));
-		System.out.println("Header value matched : Expected= "+expvalue +" Actual Value= "+actualValue);
+		System.out.println("Value matched : Expected= "+expvalue +" Actual Value= "+actualValue);
 	}
 
 	public static void validateStatusCode(int statusCoode) {
