@@ -75,3 +75,33 @@ public class ParameterizedPayload2 {
      }
 }
 </pre>
+
+## Payload From Files
+This approach can be used for static payload, where we can directly get the payload from external file and pass it in the body.
+<pre>
+import java.nio.file.Files;
+import java.nio.file.Paths;
+
+public class ReadExternalFile {
+
+    public static String getPayload() {
+
+        String filename = "./data/cart.json";
+        try {
+            String data = new String (Files.readAllBytes(Paths.get(filename)));
+            return data;
+        }
+        catch(Exception e) {
+            e.printStackTrace();
+        }
+        return null;
+        
+    }
+    public static void main(String[] args) {
+        
+        //httpRequest.body(getPayload());
+        System.out.println(getPayload());
+
+    }
+}
+</pre>
