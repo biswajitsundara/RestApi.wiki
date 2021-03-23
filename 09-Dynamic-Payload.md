@@ -18,7 +18,7 @@ The solution is to go for `dynamic payload` and there are different ways to achi
 * **Serialization/De Serialization** - One of the most efficient and widely used approach using POJO classes  
 
 ## Parameterized Payload
-Below is a simple example to use parameterized payload. Also lets say we want to create 100 employees then we don't have to add too much code. We can use testNG data provider. The data provider will return an array of the 2D string arrays and that will run multiple times and using this parameterized approach we can make 100 unique API calls.
+Below is a simple example to use parameterized payload. 
 <pre>
 public class ParameterizedPayload {
 
@@ -39,4 +39,39 @@ public class ParameterizedPayload {
      }
 }
 
+</pre>
+
+## TestNG Data Provider
+Lets say we want to create 100 employees then we don't have to write the post method 100 times. We can use testNG data provider. The data provider will run it multiple times and using this parameterized approach we can make 100 unique API calls.
+<pre>
+import org.testng.annotations.DataProvider;
+import org.testng.annotations.Test;
+
+public class ParameterizedPayload2 {
+
+
+     public static String getEmployeeInfo(String empName, String sex, int sal) {
+
+          return "{\r\n" + 
+                    "   \"name\": \""+empName+"\",\r\n" + 
+                    "    \"sex\": \""+sex+"\",\r\n" + 
+                    "    \"salary\": "+sal+"\r\n" + 
+                    "}";
+     }
+
+
+     @DataProvider(name = "employeeData")
+     public Object[][] fetchdata() {
+          return new Object[][] { {"Amol","Male",3000},{"Jaggy","Male",4000},{"Amisha","Female",3000} };
+
+     }
+
+     @Test(dataProvider="employeeData")
+     public void postCall(String ename, String sex, int sal) {
+
+          String bodyJson = getEmployeeInfo(ename,sex,sal);
+          httpRequest.body(bodyJson);
+          System.out.println(bodyJson);
+     }
+}
 </pre>
