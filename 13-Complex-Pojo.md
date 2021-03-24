@@ -75,7 +75,7 @@ public class TestCase {
 
         //Better approach without index
         List<Laptops> laptops = shop.getProducts().getLaptops();
-        for(int i=0;i<laptops.size();i++) {
+        for(int i=0;i&lt;laptops.size();i++) {
             if(laptops.get(i).getName().contentEquals("Sony vio")) {
                 System.out.println(laptops.get(i).getPrice());
                 break;
