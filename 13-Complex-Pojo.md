@@ -89,7 +89,7 @@ public class TestCase {
         List<String> actualList= new ArrayList<String>();
         List<Mobiles> mobileList = shop.getProducts().getMobiles();
 
-        for(int j=0;j<mobileList.size();j++) {
+        for(int j=0;j&lt;mobileList.size();j++) {
             actualList.add(mobileList.get(j).getName());
         }
 
