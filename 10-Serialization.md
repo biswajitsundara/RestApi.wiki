@@ -1,13 +1,24 @@
-Rest Assured expects the body in the JSON format and the response also. 
+Serialization comes to picture when we want to make a `POST` call. 
+* RestAssured expects the body to contain data in JSON format 
+* Using serialization technique we achieve that
 * Serialization means to convert the java object to the string 
-* De-serialization is the reverse process (string to object)
-* Using POJO classes we can achieve this.
+* We use POJO class
+
+## Steps to Serialize 
+* Create one object of the POJO class
+* Initialize the fields using setter methods.
+* Pass the object in the request body
 
 ## Serialization
-Lets see how can we achieve serialization using the POJO classes. Here the setMethods are used to set the values.
+Below is a simple example how we are setting the values using the setMethods and then passing the pojo class object to the request body. If we run the below code it will print a json string.
+
 <pre>
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+
+
 public class Message {
-     
+
      private String message;
      private String name;
      public String getMessage() {
@@ -25,21 +36,19 @@ public class Message {
 
 
      public static void main(String args[]) {
-          
+
           Message m = new Message();
           m.setMessage("Hey Mark");
-          m.setMessage("Robin");
-          
-          httpRequest.body(m);
+          m.setName("Robin");
+
+          Gson gson = new GsonBuilder().setPrettyPrinting().create();
+
+          String json = gson.toJson(m);
+          System.out.println(json);
+
+          //httpRequest.body(json);
      }
 
 }
 </pre>
 
-## De Serialization
-In De Serialization the response will be mapped to the class object and using the getMethods we can fetch the values.
-
-## Libraries
-We need to have following libraries 
-* GSON (or Jackson for JSON)
-* Jaxb (for XML)
