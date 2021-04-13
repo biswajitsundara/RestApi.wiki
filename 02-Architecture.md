@@ -39,4 +39,17 @@ Hotels.com displays rooms availability for different hotels. Now if someone want
  </pre>
 
 ## REST Constraints
-expand
+There are 6 constraints that makes any API truly Restful.
+
+### Client Server
+* The REST application should have a client-server architecture
+* Client & Servers are separated or decoupled
+* So they both can evolve independently 
+* Means client can move from one version to another without disturbing the server and vice versa.
+* Clients need not to worry about the business logic/data access.
+* Servers need not to worry about the front end UI   
+
+### Stateless
+* The server doesn't store any state/session information of the clients
+* Clients can store the session information. 
+
