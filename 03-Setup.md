@@ -33,6 +33,11 @@ To work with POJO classes we would need the below jar files.
 * However never use web plugin in your project, that's a security breach.
 * Always prefer postman desktop app.
 
+# Swagger
+There's nothing to setup here but ask the developers to share the swagger link.
+* Swagger is a documentation tool that contains all the information related to the API
+* Here is a sample url - https://petstore.swagger.io/
+
 # Json Editor
 This online tool really helps in analyzing the json tree, however never use it for your company project. It would be a security breach.
 <br>https://jsoneditoronline.org
