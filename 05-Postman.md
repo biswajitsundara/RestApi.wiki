@@ -28,7 +28,7 @@ Postman is a good API client using which we can test APIs manually. In real time
 * As we have added the content type, we will see an entry is added under headers `Content-Type=application/json`
 * Click on `Send`
 
-## Validating the Response
+### Validating the Response
 Compare the response with the sample response you have
 * It should have a status field "status":"OK"
 * It should have place field "place_id": "fdfsdfs42342342"
@@ -57,7 +57,7 @@ Compare the response with the sample response you have
 * Please note, we can also use `POST` call instead of `DELETE` call
 * It depends on how the API is designed. In real time mostly `POST` is used.
 
-## Create UPDATE request
+## Create PUT request
 * Create another request under that project `UpdatePlace`
 * Select the method `PUT`
 * Enter the base url = `https://rahulshettyacademy.com`
