@@ -1,12 +1,5 @@
 Postman is a good API client using which we can test APIs manually. In real time the first step is to test the API manually using Postman and then go for automation. Lets look into the CRUD operation using postman.
 
-## How to install
-* Download the desktop application - https://www.postman.com/downloads/
-* first it will ask you to signup and then you can use it
-* There's web plugin too
-* However never use web plugin in your project, that's a security breach.
-* Always prefer postman desktop app.
-
 ## Create a project
 * Go to Left Side nav bar and select tab `Collections`
 * Click on `New Collection`
