@@ -50,4 +50,4 @@
 Some folks say endpoint is the complete url like `https://google.com/images` however that's not right. Endpoint is only the path that points to the resource like `/images`. In swagger we see the endpoints and the GET/POST methods beside that. Also we might have the `qa` server or `prod` server but the end points do not change. Only the basepath or host changes.
 
 ## Reference
-https://idratherbewriting.com/learnapidoc/docapis_resource_endpoints.html#:~:text=The%20full%20path%20that%20contains,%2Fsurfreport%2F%7BbeachId%7D%20).
+https://idratherbewriting.com/learnapidoc/docapis_resource_endpoints.html
