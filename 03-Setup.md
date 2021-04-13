@@ -26,6 +26,13 @@ To work with POJO classes we would need the below jar files.
 **XML Files**
 * jaxb
 
+# Postman Installation
+* Download the desktop application - https://www.postman.com/downloads/
+* first it will ask you to signup and then you can use it
+* There's web plugin too
+* However never use web plugin in your project, that's a security breach.
+* Always prefer postman desktop app.
+
 # Json Editor
 This online tool really helps in analyzing the json tree, however never use it for your company project. It would be a security breach.
 <br>https://jsoneditoronline.org
