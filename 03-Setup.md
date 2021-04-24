@@ -39,7 +39,8 @@ There's nothing to setup here but ask the developers to share the swagger link.
 * Here is a sample url - https://petstore.swagger.io/
 
 # Json Editor
-This online tool really helps in analyzing the json tree.
+* This online tool really helps in analyzing the json tree.
 * however never use it for your company project. 
 * It would be a security breach.
-<br>https://jsoneditoronline.org
+
+https://jsoneditoronline.org
