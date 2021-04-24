@@ -74,3 +74,14 @@ There are basically 4 elements
 * HATEOS (Hypermedia As The Engine Of application State) - Mention links of each response so other resource can be retrieved.
 
 **Layred System**
+* The architecture should be composed of layers
+* Each layer is responsible for specific function
+* One layer is not aware of another layer except the immediate layer
+* Limits the complexity since layers are decoupled.
+* Advantage is security. If one layer is attacked then other layers can be safe.
+* Disadvantage is the network latency
+
+**Code on Demand**
+* Optional constraint
+* In addition to the data, it can provide executable codes to the client
+* Due to this it has severe security threats.
