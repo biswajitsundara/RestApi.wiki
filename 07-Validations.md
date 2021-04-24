@@ -1,3 +1,27 @@
+We can validate the api response using `hamcrest` library. 
+* We can check the status code, verify if the value exists for the key
+* Check if header contains specific value.
+
+### Validate Field Value
+<pre>
+ JsonPath jp = new JsonPath(responseString);
+ String actualValue = jp.getString(fieldname);
+ assertThat(actualValue,equalTo(expvalue));
+</pre>
+
+### Validate Header Value
+<pre>
+String actualValue = response.getHeader(fieldname);
+assertThat(actualValue,equalTo(expvalue));
+</pre>
+
+### Validate Status Code
+<pre>
+int actualStatusCode= response.getStatusCode()
+assertThat(actualStatusCode,equalTo(expStatusCode));
+</pre>
+
+### Complete Code
 <pre>
 import static org.hamcrest.MatcherAssert.assertThat; 
 import static org.hamcrest.Matchers.*;
