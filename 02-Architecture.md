@@ -35,13 +35,14 @@ Hotels.com displays rooms availability for different hotels. Now if someone want
 * The API sends response to the front end and it gets displayed on UI  
  <pre>Hotels.com --------> Mariott API ---------> Mariott Backend Code
                                                        |
+                                                       v                                                       
                                                      Database 
  </pre>
 
 ## REST Constraints
 There are 6 constraints that makes any API truly Restful.
 
-### Client Server
+**Client Server**
 * The REST application should have a client-server architecture
 * Client & Servers are separated or decoupled
 * So they both can evolve independently 
@@ -49,7 +50,27 @@ There are 6 constraints that makes any API truly Restful.
 * Clients need not to worry about the business logic/data access.
 * Servers need not to worry about the front end UI   
 
-### Stateless
+**Stateless**
 * The server doesn't store any state/session information of the clients
 * Clients can store the session information. 
+* All the information is contained in the request.
+* We can understand what is it doing just by looking at the request as there's no state involved.
+* One down side is, it consumes more network bandwidth since all information has to be sent always.
 
+**Cache**
+* When a server sends response then it specifies if this is cacheable and for how long.
+* Due to this feature, the subsequent requests need not go to server and retrieved from cache.
+* This reduces the network latency
+* Down side is sometimes users have to deal with stale data.
+
+**Unfirm Interface**
+* This is a key differentiator between REST and non REST API
+* Different type of application (web, mobile app etc) need an uniform way of interacting with server.
+
+There are basically 4 elements
+* Identification Of Resource (by url e.g api/users/1)
+* Manipulation of resource through representation (json response is a representation)
+* Self descriptive message for each request (all the details should be in the request)
+* HATEOS (Hypermedia As The Engine Of application State) - Mention links of each response so other resource can be retrieved.
+
+**Layred System**
