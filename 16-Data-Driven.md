@@ -59,3 +59,64 @@ Map<String, Object> dataMaps = dataTable.getDataMap();
 
 //httpRequest.body(dataMaps)
 </pre>
+
+
+## Actual Test
+<pre>
+public class HashMapPayload {
+
+     public static Map<String,Object> getPayLoad() {
+
+          //This is a nested json so create a separate map
+          Map<String, Object>  locationMap = new HashMap<>();
+          locationMap.put("lat", "-38.383494");
+          locationMap.put("lng", "33.427362");
+
+          //This is an array in the json body
+          Object[] typesArray = {"shoe park","shop"};
+
+          //The map to hold all the fields and values
+          Map<String, Object>  jsonAsMap = new HashMap<>();
+          jsonAsMap.put("location", locationMap);
+          jsonAsMap.put("accuracy", "50");
+          jsonAsMap.put("name", "Frontline house");
+          jsonAsMap.put("phone_number", "(+91) 983 893 3937");
+          jsonAsMap.put("address", "29, side layout, cohen 09");
+          jsonAsMap.put("types", typesArray);
+          jsonAsMap.put("website", "http://google.com");
+          jsonAsMap.put("language", "French-IN");
+
+          return jsonAsMap;
+     }
+
+     public static void main(String[] args) {
+
+          //1.Set the base URL
+          RestAssured.baseURI = "https://rahulshettyacademy.com";
+
+          //2.Create the request Object
+          RequestSpecification httpRequest = RestAssured.given();
+
+          //3.Add query parameter
+          httpRequest.queryParam("key", "qaclick123");
+
+          //4.Add header information
+          httpRequest.header("ContentType","application/json");
+
+          //5.Add body
+          httpRequest.body(getPayLoad());
+
+          //6.Make the POST call and get response
+          Response response = httpRequest.post("/maps/api/place/add/json");
+
+          //7.Convert response body to string
+          String resBodyString = response.getBody().asString();
+
+          //8.Print response
+          System.out.println(resBodyString);
+     }
+
+}
+</pre>
+
+Ref: https://github.com/rest-assured/rest-assured/wiki/Usage#create-json-from-a-hashmap
