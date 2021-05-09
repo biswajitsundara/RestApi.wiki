@@ -48,3 +48,40 @@ We can download and test JIRA rest api
 * Every Jira project has a name and key. The key of the project used here is TEST
 * Once we hit the end point, it will generate a response with the issue id
 * Ref - https://developer.atlassian.com/server/jira/platform/jira-rest-api-examples/ 
+
+## Get Issue
+* We can fetch the issue details using the issue id
+* Method = GET
+* url = http://localhost:8080/rest/api/2/issue/{IssueId or Key}
+* From the response we can get the status, assignee, priority etc.
+* We can also search using the status, assignee also, check the documentation.
+
+## Delete Issue
+* Use the same url that we use to fetch issue
+* url = http://localhost:8080/rest/api/2/issue/{IssueId or Key}
+* Method = DELETE
+
+### Update Issue
+* Let's say we want to update comment on existing issues
+* url = http://localhost:8081/rest/api/2/issue/{IssueId or Key}
+* Method = PUT
+* Use header information same as POST method
+* Body payload 
+<pre>
+{
+   "update": {
+   "description": [
+         {
+            "set": "JIRA should also come with a free pony"
+         }
+      ],
+      "comment": [
+         {
+            "add": {
+               "body": "This request was originally written in French, which most of our developers can't read"
+            }
+         }
+      ]
+   }
+}
+</pre>
